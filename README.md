@@ -64,7 +64,7 @@ Personal_Fitness_OS_交付/
 ├── assets/
 │   ├── muscles-front.svg         # 原创正面肌肉示意图（18 个肌群位点，可点击）
 │   └── muscles-back.svg          # 原创背面肌肉示意图
-├── screenshots/                  # README 展示用的 4 张预览截图（桌面 / 手机）
+├── screenshots/                  # 预览截图（桌面 / 手机）与 GitHub 社交分享图 social-preview.png（1280×640）
 ├── data/                         # 模块化数据（JSON）
 │   ├── muscles.json              # 18 块肌肉：位置/功能/发力/错误/协同/推荐动作
 │   ├── exercises.json            # 53 个动作（含 12 个重点动作）完整字段
