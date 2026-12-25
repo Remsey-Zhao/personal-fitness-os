@@ -1,7 +1,21 @@
 # Personal Fitness OS · 个人健身学习与成长系统
 
+**离线优先的个人健身学习与成长系统：把「今天练什么、怎么吃、为什么这样练、如何记住、如何长期追踪」装进一个可直接打开的单文件网页。**
+
+<p>
+  <a href="https://remsey-zhao.github.io/personal-fitness-os/"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-%E7%82%B9%E5%BC%80%E5%8D%B3%E7%94%A8-22c55e?style=for-the-badge" alt="在线体验"></a>
+  <a href="https://remsey-zhao.github.io/personal-fitness-os/Personal_Fitness_OS.html"><img src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E5%8D%95%E6%96%87%E4%BB%B6-463%20KB-0ea5e9?style=for-the-badge&logo=html5&logoColor=white" alt="下载单文件"></a>
+  <a href="https://github.com/Remsey-Zhao/personal-fitness-os/releases/latest"><img src="https://img.shields.io/github/v/release/Remsey-Zhao/personal-fitness-os?style=for-the-badge&label=Release&color=22c55e" alt="最新 Release"></a>
+</p>
+
+![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)
+![单文件](https://img.shields.io/badge/%E5%8D%95%E6%96%87%E4%BB%B6-463%20KB-1f2937?style=flat-square)
+![零依赖](https://img.shields.io/badge/%E4%BE%9D%E8%B5%96-%E9%9B%B6-1f2937?style=flat-square)
+![离线可用](https://img.shields.io/badge/%E7%A6%BB%E7%BA%BF-%E5%8F%AF%E7%94%A8-1f2937?style=flat-square)
+![数据仅存本机](https://img.shields.io/badge/%E6%95%B0%E6%8D%AE-%E4%BB%85%E5%AD%98%E6%9C%AC%E6%9C%BA%E6%B5%8F%E8%A7%88%E5%99%A8-1f2937?style=flat-square)
+
 > **在线访问（可直接分享）：<https://remsey-zhao.github.io/personal-fitness-os/>**  
-> 也可以下载单文件 [Personal_Fitness_OS.html](./Personal_Fitness_OS.html) 离线使用。页面不需要登录、没有后端；你的身体数据只保存在你自己的浏览器里。
+> 也可以下载单文件 [Personal_Fitness_OS.html](./Personal_Fitness_OS.html) 离线使用，或到 [Releases](https://github.com/Remsey-Zhao/personal-fitness-os/releases/latest) 下载正式版本。页面不需要登录、没有后端；你的身体数据只保存在你自己的浏览器里。
 
 ![桌面端首页](./screenshots/dashboard-desktop.png)
 
@@ -12,6 +26,7 @@
 <p><img src="./screenshots/dashboard-mobile.png" alt="手机端首页" width="260"></p>
 
 ---
+
 
 面向零基础健身者的离线个人健身学习与执行系统：把「今天练什么、怎么吃、为什么这样练、如何记住、如何长期追踪」放进一个可直接双击打开的单文件网页里。
 
@@ -40,6 +55,7 @@
 ```
 Personal_Fitness_OS_交付/
 ├── Personal_Fitness_OS.html      # 可直接双击打开的单文件成品（CSS/JS/数据/SVG 全部内联）
+├── LICENSE                       # MIT 开源许可证
 ├── README.md                     # 本文件
 ├── TEST_REPORT.md                # 测试报告（含自动化与浏览器端到端结果、修复记录）
 ├── SOURCES.md                    # 科学参考资料、数据来源、链接核验状态与授权说明
@@ -48,6 +64,7 @@ Personal_Fitness_OS_交付/
 ├── assets/
 │   ├── muscles-front.svg         # 原创正面肌肉示意图（18 个肌群位点，可点击）
 │   └── muscles-back.svg          # 原创背面肌肉示意图
+├── screenshots/                  # README 展示用的 4 张预览截图（桌面 / 手机）
 ├── data/                         # 模块化数据（JSON）
 │   ├── muscles.json              # 18 块肌肉：位置/功能/发力/错误/协同/推荐动作
 │   ├── exercises.json            # 53 个动作（含 12 个重点动作）完整字段
@@ -170,3 +187,11 @@ bun tests/link-check.mjs
 - LocalStorage 持久化 + JSON 导入/导出
 - 构建：Bun 脚本（`build.mjs`）把 `src/`、`data/`、`assets/` 内联为单文件 HTML
 - 测试：Bun 运行时 + WebKit WebView（桌面 1440×1000、手机 390×844、以及 320px 溢出检查）
+
+---
+
+## 九、开源许可证
+
+- 本项目的源代码、文档与原创内容（含原创 SVG 示意图、课程与记忆卡文案）采用 [MIT License](./LICENSE) 开源：你可以自由使用、修改、再发布，只需保留版权声明与许可证文本。
+- [SOURCES.md](./SOURCES.md) 列出的第三方参考文献、开放教材与数据来源仍归各自原作者 / 机构所有，并遵循其原有许可（如 OpenStax 教材为 CC BY 4.0）；本项目仅作引用与转述，不重新授权这些第三方内容。
+- 本项目不构成医疗建议；使用前请阅读「五、科学边界与重要声明」。
