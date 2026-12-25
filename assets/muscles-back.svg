@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 520" role="img" aria-label="muscles-back" class="muscle-map-svg">
+<style>
+  .body-base ellipse, .body-base path { fill: var(--body-base, #1b242c); stroke: var(--body-line, #2c3a45); stroke-width: 1; }
+  .muscle { cursor: pointer; outline: none; }
+  .muscle-shape { fill: var(--muscle-fill, #2f6b58); stroke: var(--muscle-stroke, #0b1512); stroke-width: 1.1; transition: fill .15s ease; }
+  .muscle:hover .muscle-shape, .muscle:focus-visible .muscle-shape { fill: var(--muscle-hover, #4fae8f); }
+  .muscle.active .muscle-shape { fill: var(--muscle-active, #8b6cf6); stroke: var(--muscle-active-stroke, #d9ceff); stroke-width: 1.6; }
+  .muscle-line { fill: none; stroke: var(--muscle-stroke, #0b1512); stroke-width: 1.2; pointer-events: none; }
+</style>
+
+  <g class="body-base">
+    <ellipse cx="120" cy="42" rx="23" ry="29"/>
+    <path d="M109 64 L131 64 L134 86 L106 86 Z"/>
+    <path d="M84 86 Q120 73 156 86 L151 166 L145 206 L95 206 L89 166 Z"/>
+    <path d="M62 96 L82 104 L59 210 L40 204 Z"/>
+    <path d="M40 204 L59 210 L42 314 L25 308 Z"/>
+    <ellipse cx="32" cy="326" rx="10" ry="15" transform="rotate(8 32 326)"/>
+    <path d="M178 96 L158 104 L181 210 L200 204 Z"/>
+    <path d="M200 204 L181 210 L198 314 L215 308 Z"/>
+    <ellipse cx="208" cy="326" rx="10" ry="15" transform="rotate(-8 208 326)"/>
+    <path d="M94 206 L120 206 L116 350 L90 350 Z"/>
+    <path d="M90 350 L116 350 L109 458 L92 458 Z"/>
+    <path d="M92 458 L109 458 L111 474 L84 474 Z"/>
+    <path d="M146 206 L120 206 L124 350 L150 350 Z"/>
+    <path d="M150 350 L124 350 L131 458 L148 458 Z"/>
+    <path d="M148 458 L131 458 L129 474 L156 474 Z"/>
+  </g>
+  <g class="muscle" data-muscle="trapezius" tabindex="0" role="button" aria-label="斜方肌"><title>斜方肌</title><path class="muscle-shape" d="M96 86 Q120 74 144 86 L162 108 Q134 124 120 154 Q106 124 78 108 Z"/></g>
+  <g class="muscle" data-muscle="deltoid_posterior" tabindex="0" role="button" aria-label="三角肌后束"><title>三角肌后束</title><ellipse class="muscle-shape" cx="60" cy="120" rx="11" ry="22" transform="rotate(-12 60 120)"/><ellipse class="muscle-shape" cx="180" cy="120" rx="11" ry="22" transform="rotate(12 180 120)"/></g>
+  <g class="muscle" data-muscle="latissimus" tabindex="0" role="button" aria-label="背阔肌"><title>背阔肌</title><path class="muscle-shape" d="M84 126 Q104 132 114 152 L118 192 Q106 204 92 198 Q80 174 78 146 Z"/><path class="muscle-shape" d="M156 126 Q136 132 126 152 L122 192 Q134 204 148 198 Q160 174 162 146 Z"/></g>
+  <g class="muscle" data-muscle="rhomboids" tabindex="0" role="button" aria-label="菱形肌"><title>菱形肌</title><path class="muscle-shape" d="M104 120 L114 112 L117 140 L107 148 Z"/><path class="muscle-shape" d="M136 120 L126 112 L123 140 L133 148 Z"/></g>
+  <g class="muscle" data-muscle="triceps" tabindex="0" role="button" aria-label="肱三头肌"><title>肱三头肌</title><ellipse class="muscle-shape" cx="56" cy="174" rx="13" ry="32" transform="rotate(8 56 174)"/><ellipse class="muscle-shape" cx="184" cy="174" rx="13" ry="32" transform="rotate(-8 184 174)"/></g>
+  <g class="muscle" data-muscle="forearms" tabindex="0" role="button" aria-label="前臂肌群"><title>前臂肌群</title><ellipse class="muscle-shape" cx="40" cy="262" rx="11" ry="45" transform="rotate(8 40 262)"/><ellipse class="muscle-shape" cx="200" cy="262" rx="11" ry="45" transform="rotate(-8 200 262)"/></g>
+  <g class="muscle" data-muscle="erector_spinae" tabindex="0" role="button" aria-label="竖脊肌"><title>竖脊肌</title><rect class="muscle-shape" x="108" y="156" width="7" height="52" rx="3.5"/><rect class="muscle-shape" x="125" y="156" width="7" height="52" rx="3.5"/></g>
+  <g class="muscle" data-muscle="gluteus_medius" tabindex="0" role="button" aria-label="臀中肌"><title>臀中肌</title><ellipse class="muscle-shape" cx="98" cy="216" rx="12" ry="14" transform="rotate(-20 98 216)"/><ellipse class="muscle-shape" cx="142" cy="216" rx="12" ry="14" transform="rotate(20 142 216)"/></g>
+  <g class="muscle" data-muscle="gluteus_maximus" tabindex="0" role="button" aria-label="臀大肌"><title>臀大肌</title><ellipse class="muscle-shape" cx="107" cy="240" rx="20" ry="24" transform="rotate(8 107 240)"/><ellipse class="muscle-shape" cx="133" cy="240" rx="20" ry="24" transform="rotate(-8 133 240)"/></g>
+  <g class="muscle" data-muscle="hamstrings" tabindex="0" role="button" aria-label="腘绳肌"><title>腘绳肌</title><path class="muscle-shape" d="M95 268 L117 268 Q116 312 110 346 Q101 352 93 344 Q90 306 95 268 Z"/><path class="muscle-shape" d="M145 268 L123 268 Q124 312 130 346 Q139 352 147 344 Q150 306 145 268 Z"/></g>
+  <g class="muscle" data-muscle="calves" tabindex="0" role="button" aria-label="小腿肌群"><title>小腿肌群</title><ellipse class="muscle-shape" cx="102" cy="400" rx="13" ry="44" transform="rotate(2 102 400)"/><ellipse class="muscle-shape" cx="138" cy="400" rx="13" ry="44" transform="rotate(-2 138 400)"/></g>
+</svg>

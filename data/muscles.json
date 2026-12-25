@@ -1,0 +1,517 @@
+{
+ "_source": "人体解剖学通用教材与 OpenStax Anatomy & Physiology 2e 的示意性整理；用于健身入门，不替代医学诊断。",
+ "muscles": [
+  {
+   "id": "pectoralis_major",
+   "zh": "胸大肌",
+   "en": "Pectoralis major",
+   "view": "front",
+   "group": "胸部",
+   "position": "位于胸前壁浅层，左右各一，覆盖胸廓前上方，从锁骨内侧、胸骨延伸到上臂肱骨。",
+   "function": "使肩关节内收、内旋和水平内收；锁骨部参与肩屈。是把手臂向前推、合拢的主要发力肌。",
+   "activation": "沉肩、肩胛骨微微后缩并贴住胸廓，用胸口“夹”向中线；推起时肘部不要外翻成 90°。",
+   "exercises": [
+    "barbell_bench_press",
+    "dumbbell_bench_press",
+    "incline_dumbbell_press",
+    "push_up",
+    "machine_chest_press",
+    "pec_deck_fly",
+    "cable_fly",
+    "dips"
+   ],
+   "mistakes": [
+    "肩胛骨前伸、耸肩，导致肩前侧代偿",
+    "肘部过度外展，增加肩关节压力",
+    "底部弹震借力，失去控制"
+   ],
+   "synergists": [
+    "deltoid_anterior",
+    "triceps",
+    "biceps",
+    "rectus_abdominis"
+   ],
+   "note": "上胸（锁骨部）更偏好上斜角度；中下胸在水平或轻微下斜角度参与更多。"
+  },
+  {
+   "id": "deltoid_anterior",
+   "zh": "三角肌前束",
+   "en": "Anterior deltoid",
+   "view": "front",
+   "group": "肩部",
+   "position": "位于肩部前侧，起自锁骨外侧 1/3，止于肱骨三角肌粗隆。",
+   "function": "肩关节屈曲、水平内收和内旋，是推类动作（卧推、推举）的重要协同肌。",
+   "activation": "推举时肘部略向前，主动把上臂抬向正前方；不要用下背过伸代替肩屈。",
+   "exercises": [
+    "dumbbell_shoulder_press",
+    "overhead_press",
+    "barbell_bench_press",
+    "incline_dumbbell_press",
+    "machine_shoulder_press"
+   ],
+   "mistakes": [
+    "推举时肋骨外翻、腰椎过伸",
+    "耸肩代替肩部发力",
+    "动作过快、失去离心控制"
+   ],
+   "synergists": [
+    "pectoralis_major",
+    "triceps",
+    "deltoid_lateral"
+   ]
+  },
+  {
+   "id": "deltoid_lateral",
+   "zh": "三角肌中束",
+   "en": "Lateral deltoid",
+   "view": "front",
+   "group": "肩部",
+   "position": "位于肩关节外侧，起自肩峰，止于肱骨三角肌粗隆。",
+   "function": "肩关节外展（手臂从体侧抬到与地面平行），决定肩部宽度视觉。",
+   "activation": "沉肩，肘关节微屈固定，用肘部带动向两侧抬起，抬到约肩高即可。",
+   "exercises": [
+    "lateral_raise",
+    "dumbbell_shoulder_press",
+    "overhead_press",
+    "machine_shoulder_press"
+   ],
+   "mistakes": [
+    "抬起超过肩高后耸肩、借力晃动",
+    "身体前后摆动",
+    "重量过大导致斜方肌上束代偿"
+   ],
+   "synergists": [
+    "trapezius",
+    "deltoid_anterior",
+    "deltoid_posterior"
+   ]
+  },
+  {
+   "id": "deltoid_posterior",
+   "zh": "三角肌后束",
+   "en": "Posterior deltoid",
+   "view": "back",
+   "group": "肩部",
+   "position": "位于肩关节后侧，起自肩胛冈，止于肱骨三角肌粗隆。",
+   "function": "肩关节水平外展、后伸与外旋，负责把手臂向后拉、向外打开。",
+   "activation": "胸口贴向大腿或上斜板，肘部微屈，用肩后侧把哑铃向两侧打开，不要用斜方肌夹背。",
+   "exercises": [
+    "bent_over_reverse_fly",
+    "face_pull",
+    "seated_cable_row",
+    "barbell_row",
+    "dumbbell_row"
+   ],
+   "mistakes": [
+    "重量过大，变成耸肩和夹背",
+    "躯干上下弹动借力",
+    "肘部过度弯曲变成划船"
+   ],
+   "synergists": [
+    "trapezius",
+    "rhomboids",
+    "latissimus",
+    "deltoid_lateral"
+   ]
+  },
+  {
+   "id": "biceps",
+   "zh": "肱二头肌",
+   "en": "Biceps brachii",
+   "view": "front",
+   "group": "手臂",
+   "position": "位于上臂前侧，长头与短头分别起自肩胛骨，止于桡骨粗隆。",
+   "function": "屈肘、前臂旋后（掌心向上翻转），长头辅助肩屈。",
+   "activation": "肘部固定在身体两侧，手腕保持中立，屈肘时想“用肘窝把小臂卷起来”。",
+   "exercises": [
+    "barbell_curl",
+    "dumbbell_curl",
+    "hammer_curl",
+    "pull_up",
+    "lat_pulldown",
+    "seated_cable_row"
+   ],
+   "mistakes": [
+    "用躯干前后摆动借力",
+    "肘部向前漂移变成肩屈",
+    "顶部完全放松、底部没有控制"
+   ],
+   "synergists": [
+    "forearms",
+    "latissimus",
+    "rhomboids"
+   ]
+  },
+  {
+   "id": "triceps",
+   "zh": "肱三头肌",
+   "en": "Triceps brachii",
+   "view": "back",
+   "group": "手臂",
+   "position": "位于上臂后侧，分长头、外侧头、内侧头，起自肩胛骨与肱骨，止于尺骨鹰嘴。",
+   "function": "伸肘；长头还参与肩关节后伸与稳定。",
+   "activation": "固定大臂，只让前臂在肘关节处伸展，完全伸直时主动收紧上臂后侧。",
+   "exercises": [
+    "triceps_pushdown",
+    "overhead_triceps_extension",
+    "skull_crusher",
+    "dips",
+    "bench_dip",
+    "push_up",
+    "machine_chest_press"
+   ],
+   "mistakes": [
+    "大臂前后摆动借力",
+    "下压时手腕过度屈曲、肘部外翻",
+    "重量过大导致肩部前倾"
+   ],
+   "synergists": [
+    "pectoralis_major",
+    "deltoid_anterior",
+    "forearms"
+   ]
+  },
+  {
+   "id": "forearms",
+   "zh": "前臂肌群",
+   "en": "Forearm muscles",
+   "view": "front",
+   "group": "手臂",
+   "position": "位于前臂掌侧与背侧，包含屈肌群、伸肌群和肱桡肌等。",
+   "function": "屈伸手腕、手指，负责握力；几乎所有拉类与持重动作都由前臂传递力量。",
+   "activation": "握紧杠杆时保持手腕中立（不要塌腕），用全手掌握住而不是只勾手指。",
+   "exercises": [
+    "hammer_curl",
+    "barbell_curl",
+    "dumbbell_curl",
+    "barbell_row",
+    "dumbbell_row",
+    "lat_pulldown",
+    "pull_up",
+    "standing_calf_raise"
+   ],
+   "mistakes": [
+    "手腕过度后伸或内扣",
+    "只靠手指勾住大重量",
+    "握力先于目标肌群疲劳时硬撑"
+   ],
+   "synergists": [
+    "biceps",
+    "triceps"
+   ]
+  },
+  {
+   "id": "latissimus",
+   "zh": "背阔肌",
+   "en": "Latissimus dorsi",
+   "view": "back",
+   "group": "背部",
+   "position": "位于背部中下外侧，覆盖下背到腋下，起自胸腰筋膜等，止于肱骨结节间沟。",
+   "function": "肩关节内收、后伸与内旋，把手臂从高处拉回身体；是垂直拉与水平拉的主角。",
+   "activation": "先沉肩，再把肘部向腰侧拉，想象把腋下夹紧，而不是用手臂拽。",
+   "exercises": [
+    "lat_pulldown",
+    "pull_up",
+    "seated_cable_row",
+    "barbell_row",
+    "dumbbell_row",
+    "straight_arm_pulldown",
+    "inverted_row"
+   ],
+   "mistakes": [
+    "耸肩、用斜方肌上束发力",
+    "只拉一半幅度",
+    "身体后仰过大，把划船变成仰卧起坐"
+   ],
+   "synergists": [
+    "trapezius",
+    "rhomboids",
+    "deltoid_posterior",
+    "biceps"
+   ]
+  },
+  {
+   "id": "trapezius",
+   "zh": "斜方肌",
+   "en": "Trapezius",
+   "view": "back",
+   "group": "背部",
+   "position": "位于项部与背上部浅层，呈菱形，起自颅底、颈椎与胸椎棘突，止于锁骨与肩胛骨。",
+   "function": "上束提肩胛骨，中束后缩肩胛骨，下束下沉肩胛骨；也参与颈部活动。",
+   "activation": "拉类动作先“沉肩”，再用肩胛骨带动手臂；中下束要有意识把肩胛向下、向后收。",
+   "exercises": [
+    "face_pull",
+    "bent_over_reverse_fly",
+    "seated_cable_row",
+    "barbell_row",
+    "lat_pulldown",
+    "dumbbell_row"
+   ],
+   "mistakes": [
+    "上束过度代偿导致耸肩",
+    "只夹肩胛骨而不动大臂",
+    "颈部前探"
+   ],
+   "synergists": [
+    "rhomboids",
+    "deltoid_posterior",
+    "latissimus"
+   ]
+  },
+  {
+   "id": "rhomboids",
+   "zh": "菱形肌",
+   "en": "Rhomboids",
+   "view": "back",
+   "group": "背部",
+   "position": "位于背上部深层、肩胛骨内侧缘与脊柱之间，被斜方肌覆盖。",
+   "function": "后缩（夹紧）并上提肩胛骨，帮助维持肩胛骨贴靠胸廓。",
+   "activation": "划船和面拉时，先用肩胛骨夹紧，再屈肘把手拉向身体。",
+   "exercises": [
+    "seated_cable_row",
+    "barbell_row",
+    "dumbbell_row",
+    "face_pull",
+    "inverted_row",
+    "bent_over_reverse_fly"
+   ],
+   "mistakes": [
+    "圆肩含胸时强行拉背",
+    "只用手臂拉、肩胛骨不动",
+    "重量过大导致耸肩"
+   ],
+   "synergists": [
+    "trapezius",
+    "deltoid_posterior",
+    "latissimus"
+   ]
+  },
+  {
+   "id": "rectus_abdominis",
+   "zh": "腹直肌",
+   "en": "Rectus abdominis",
+   "view": "front",
+   "group": "核心",
+   "position": "位于腹前壁正中两侧，起自耻骨，止于胸骨剑突与肋软骨。",
+   "function": "屈曲躯干、后倾骨盆，并通过收缩增加腹压稳定脊柱。",
+   "activation": "做卷腹时先呼气收腹，把肋骨向骨盆靠近；平板支撑时保持骨盆后倾、腰不塌。",
+   "exercises": [
+    "plank",
+    "crunch",
+    "hanging_leg_raise",
+    "russian_twist",
+    "dead_bug",
+    "ab_wheel_rollout",
+    "barbell_squat"
+   ],
+   "mistakes": [
+    "卷腹时用脖子发力、下巴前顶",
+    "平板支撑塌腰翘臀",
+    "憋气挤压腹压"
+   ],
+   "synergists": [
+    "obliques",
+    "erector_spinae"
+   ]
+  },
+  {
+   "id": "obliques",
+   "zh": "腹斜肌",
+   "en": "Obliques",
+   "view": "front",
+   "group": "核心",
+   "position": "位于腹壁两侧，包含腹外斜肌与腹内斜肌，连接下位肋骨与髂嵴。",
+   "function": "躯干旋转、侧屈，配合腹直肌稳定核心与骨盆。",
+   "activation": "侧平板或抗旋转动作中，保持肋骨与骨盆对齐，身体不塌不扭。",
+   "exercises": [
+    "side_plank",
+    "russian_twist",
+    "dead_bug",
+    "plank",
+    "ab_wheel_rollout",
+    "cable_fly"
+   ],
+   "mistakes": [
+    "俄罗斯转体只摆手臂不转躯干",
+    "侧平板骶骨下沉",
+    "用惯性甩动重量"
+   ],
+   "synergists": [
+    "rectus_abdominis",
+    "erector_spinae",
+    "latissimus"
+   ]
+  },
+  {
+   "id": "erector_spinae",
+   "zh": "竖脊肌",
+   "en": "Erector spinae",
+   "view": "back",
+   "group": "核心",
+   "position": "位于脊柱两侧的沟内，从骨盆延伸到胸椎与颈椎。",
+   "function": "伸展脊柱、维持躯干直立，在硬拉、深蹲和俯身动作中提供等长稳定。",
+   "activation": "硬拉时保持脊柱中立，用髋部铰链；不要靠“反弓腰”把躯干抬起来。",
+   "exercises": [
+    "conventional_deadlift",
+    "romanian_deadlift",
+    "barbell_squat",
+    "goblet_squat",
+    "barbell_row",
+    "bird_dog",
+    "back_extension"
+   ],
+   "mistakes": [
+    "硬拉时腰椎弯曲或过度反弓",
+    "核心未先收紧就开始拉",
+    "深蹲时骨盆突然翻转（屁股眨眼）"
+   ],
+   "synergists": [
+    "gluteus_maximus",
+    "hamstrings",
+    "rectus_abdominis",
+    "obliques"
+   ]
+  },
+  {
+   "id": "gluteus_maximus",
+   "zh": "臀大肌",
+   "en": "Gluteus maximus",
+   "view": "back",
+   "group": "臀腿",
+   "position": "位于骨盆后侧，起自髂骨与骶骨，止于股骨与髂胫束。",
+   "function": "伸髋并外旋髋关节，是站起来、上楼梯、臀推与硬拉的主要发力肌。",
+   "activation": "臀部先收紧，用髋伸把身体推起来；膝盖不要内扣，脚跟稳踩地面。",
+   "exercises": [
+    "barbell_hip_thrust",
+    "barbell_squat",
+    "goblet_squat",
+    "romanian_deadlift",
+    "conventional_deadlift",
+    "bulgarian_split_squat",
+    "dumbbell_lunge",
+    "leg_press"
+   ],
+   "mistakes": [
+    "臀推顶部腰椎过度反弓、下巴抬太高",
+    "深蹲起身时膝内扣、臀部先弹起",
+    "硬拉用腰拉而不是髋伸"
+   ],
+   "synergists": [
+    "hamstrings",
+    "quadriceps",
+    "erector_spinae"
+   ]
+  },
+  {
+   "id": "gluteus_medius",
+   "zh": "臀中肌",
+   "en": "Gluteus medius",
+   "view": "back",
+   "group": "臀腿",
+   "position": "位于臀部外上侧，从髂骨翼外面连接到股骨大转子。",
+   "function": "髋外展、内旋与外旋，单腿支撑时稳定骨盆。",
+   "activation": "单腿动作或髋外展时保持骨盆水平，膝盖对准第二脚趾方向。",
+   "exercises": [
+    "bulgarian_split_squat",
+    "dumbbell_lunge",
+    "barbell_hip_thrust",
+    "standing_calf_raise"
+   ],
+   "mistakes": [
+    "单腿蹲时骨盆向一侧倾斜",
+    "膝盖内扣",
+    "身体左右晃动借力"
+   ],
+   "synergists": [
+    "gluteus_maximus",
+    "quadriceps",
+    "hamstrings"
+   ],
+   "note": "资料中不单独列器械动作，作为臀大肌与腿部动作的稳定肌观察。"
+  },
+  {
+   "id": "quadriceps",
+   "zh": "股四头肌",
+   "en": "Quadriceps femoris",
+   "view": "front",
+   "group": "臀腿",
+   "position": "位于大腿前侧，含股直肌、股外侧肌、股内侧肌与股中间肌，起自骨盆/股骨，经髌腱止于胫骨。",
+   "function": "伸膝；股直肌还参与髋屈。深蹲、腿举与腿屈伸的主要目标。",
+   "activation": "膝盖对准脚尖方向，重心落在中足；下蹲时控制离心速度，起身时用大腿前侧顶起。",
+   "exercises": [
+    "barbell_squat",
+    "goblet_squat",
+    "leg_press",
+    "leg_extension",
+    "dumbbell_lunge",
+    "bulgarian_split_squat",
+    "smith_squat",
+    "hack_squat"
+   ],
+   "mistakes": [
+    "膝盖内扣",
+    "脚跟离地、膝盖过度前冲",
+    "深蹲时弯腰或骨盆眨眼"
+   ],
+   "synergists": [
+    "gluteus_maximus",
+    "hamstrings",
+    "calves"
+   ]
+  },
+  {
+   "id": "hamstrings",
+   "zh": "腘绳肌",
+   "en": "Hamstrings",
+   "view": "back",
+   "group": "臀腿",
+   "position": "位于大腿后侧，包含股二头肌、半腱肌与半膜肌，从坐骨结节延伸到膝后。",
+   "function": "屈膝与伸髋；在跑步、硬拉和腿弯举中控制大腿与骨盆。",
+   "activation": "髋铰链动作中，想象屁股向后推、用大腿后侧把重量拉起来；弯举时骨盆不要抬起。",
+   "exercises": [
+    "romanian_deadlift",
+    "conventional_deadlift",
+    "leg_curl",
+    "barbell_hip_thrust",
+    "dumbbell_lunge",
+    "bulgarian_split_squat"
+   ],
+   "mistakes": [
+    "罗马尼亚硬拉下放过深以致弯腰",
+    "腿弯举时臀部抬起借力",
+    "硬拉时膝盖锁死、只靠腰"
+   ],
+   "synergists": [
+    "gluteus_maximus",
+    "erector_spinae",
+    "calves"
+   ]
+  },
+  {
+   "id": "calves",
+   "zh": "小腿肌群",
+   "en": "Calves (gastrocnemius & soleus)",
+   "view": "back",
+   "group": "臀腿",
+   "position": "位于小腿后侧，浅层为腓肠肌，深层为比目鱼肌，经跟腱止于跟骨。",
+   "function": "踝关节跖屈（踮脚尖）；在走路、跑步与跳跃中提供推进力，并稳定踝关节。",
+   "activation": "前脚掌踩稳，缓慢提起脚跟到最高点停 1 秒，再控制下放；不要靠身体弹震。",
+   "exercises": [
+    "standing_calf_raise",
+    "seated_calf_raise",
+    "dumbbell_lunge",
+    "barbell_squat"
+   ],
+   "mistakes": [
+    "上下弹震借力",
+    "幅度过小",
+    "脚尖朝外或向内过度偏转"
+   ],
+   "synergists": [
+    "quadriceps",
+    "hamstrings",
+    "gluteus_maximus"
+   ]
+  }
+ ]
+}

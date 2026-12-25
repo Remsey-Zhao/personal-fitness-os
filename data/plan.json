@@ -1,0 +1,588 @@
+{
+ "_source": "训练计划模板基于 ACSM/NSCA 新手抗阻训练原则设计，为通用模板；需根据个体恢复与医生建议调整。",
+ "schedules": {
+  "2": {
+   "name": "每周 2 练 · 全身 A/B",
+   "desc": "工作日忙、每周只能练两次时首选。每次 45–55 分钟，全身主要动作模式全覆盖。",
+   "days": [
+    {
+     "key": "A",
+     "name": "全身 A",
+     "focus": "蹲 + 水平推 + 水平拉",
+     "weekday": "周一",
+     "items": [
+      {
+       "id": "goblet_squat",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_bench_press",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_shoulder_press",
+       "sets": 2,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "plank",
+       "sets": 2,
+       "reps": "30–40 秒",
+       "rest": 45,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_curl",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "name": "全身 B",
+     "focus": "腿举 + 垂直拉 + 髋伸",
+     "weekday": "周四",
+     "items": [
+      {
+       "id": "leg_press",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "machine_chest_press",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_row",
+       "sets": 3,
+       "reps": "10–12/侧",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "lateral_raise",
+       "sets": 2,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "dead_bug",
+       "sets": 2,
+       "reps": "8–10/侧",
+       "rest": 45,
+       "rir": "2–3"
+      }
+     ]
+    }
+   ]
+  },
+  "3": {
+   "name": "每周 3 练 · 全身 A/B/C",
+   "desc": "推荐默认方案。练一休一的节奏兼顾恢复与学习，是最适合新手的频率之一。",
+   "days": [
+    {
+     "key": "A",
+     "name": "全身 A",
+     "focus": "下蹲 + 水平推 + 划船",
+     "weekday": "周一",
+     "items": [
+      {
+       "id": "goblet_squat",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_bench_press",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_shoulder_press",
+       "sets": 2,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "plank",
+       "sets": 2,
+       "reps": "30–45 秒",
+       "rest": 45,
+       "rir": "2–3"
+      }
+     ]
+    },
+    {
+     "key": "B",
+     "name": "全身 B",
+     "focus": "腿举 + 垂直拉 + 卧推",
+     "weekday": "周三",
+     "items": [
+      {
+       "id": "leg_press",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "machine_chest_press",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "face_pull",
+       "sets": 2,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "dead_bug",
+       "sets": 2,
+       "reps": "8–10/侧",
+       "rest": 45,
+       "rir": "2–3"
+      }
+     ]
+    },
+    {
+     "key": "C",
+     "name": "全身 C",
+     "focus": "腿 + 髋 + 拉 + 手臂",
+     "weekday": "周五",
+     "items": [
+      {
+       "id": "smith_squat",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "romanian_deadlift",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_row",
+       "sets": 3,
+       "reps": "10–12/侧",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "lateral_raise",
+       "sets": 2,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_curl",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "triceps_pushdown",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      }
+     ]
+    }
+   ]
+  },
+  "4": {
+   "name": "每周 4 练 · 上下肢分化",
+   "desc": "适合每周有 4 天可训练、恢复较好的人。上肢/下肢交替，给每个部位更多专注。",
+   "days": [
+    {
+     "key": "UA",
+     "name": "上肢 A",
+     "focus": "推拉平衡",
+     "weekday": "周一",
+     "items": [
+      {
+       "id": "dumbbell_bench_press",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_shoulder_press",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "lat_pulldown",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "lateral_raise",
+       "sets": 2,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_curl",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "triceps_pushdown",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      }
+     ]
+    },
+    {
+     "key": "LA",
+     "name": "下肢 A",
+     "focus": "膝主导 + 核心",
+     "weekday": "周二",
+     "items": [
+      {
+       "id": "goblet_squat",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "romanian_deadlift",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "leg_press",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "leg_curl",
+       "sets": 2,
+       "reps": "10–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "standing_calf_raise",
+       "sets": 3,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "plank",
+       "sets": 2,
+       "reps": "30–45 秒",
+       "rest": 45,
+       "rir": "2–3"
+      }
+     ]
+    },
+    {
+     "key": "UB",
+     "name": "上肢 B",
+     "focus": "垂直推拉 + 肩背",
+     "weekday": "周四",
+     "items": [
+      {
+       "id": "machine_chest_press",
+       "sets": 3,
+       "reps": "10–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "dumbbell_row",
+       "sets": 3,
+       "reps": "10–12/侧",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "overhead_press",
+       "sets": 3,
+       "reps": "6–8",
+       "rest": 120,
+       "rir": "2–3"
+      },
+      {
+       "id": "face_pull",
+       "sets": 2,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "hammer_curl",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "triceps_pushdown",
+       "sets": 2,
+       "reps": "10–12",
+       "rest": 60,
+       "rir": "2–3"
+      }
+     ]
+    },
+    {
+     "key": "LB",
+     "name": "下肢 B",
+     "focus": "髋主导 + 臀腿",
+     "weekday": "周五",
+     "items": [
+      {
+       "id": "barbell_squat",
+       "sets": 3,
+       "reps": "6–10",
+       "rest": 120,
+       "rir": "2–3"
+      },
+      {
+       "id": "barbell_hip_thrust",
+       "sets": 3,
+       "reps": "8–12",
+       "rest": 90,
+       "rir": "2–3"
+      },
+      {
+       "id": "leg_extension",
+       "sets": 2,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "leg_curl",
+       "sets": 2,
+       "reps": "10–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "seated_calf_raise",
+       "sets": 3,
+       "reps": "12–15",
+       "rest": 60,
+       "rir": "2–3"
+      },
+      {
+       "id": "dead_bug",
+       "sets": 2,
+       "reps": "8–10/侧",
+       "rest": 45,
+       "rir": "2–3"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "phase": "适应期",
+   "theme": "学会站稳与呼吸",
+   "learn": "认识 6 个基础动作模式；理解 RIR 与组间休息；建立每周训练节奏。",
+   "train": "按所选频率完成全身训练；所有动作重量以能保持标准技术为准，宁轻勿重。",
+   "technique": "深蹲、髋铰链、卧推、划船四类动作对着镜子/手机录像自查；每次只关注 1 个技术点。",
+   "recovery": "每晚尽量 7 小时以上睡眠；训练间隔至少 48 小时；酸痛未缓解时不加重量。",
+   "advance": "能连续完成本周计划，动作全程可控、无关节疼痛，RIR 保持在 3–4。"
+  },
+  {
+   "week": 2,
+   "phase": "适应期",
+   "theme": "建立记录习惯",
+   "learn": "学会记录重量、次数、RIR；知道“训练容量 = 组 × 次 × 重量”。",
+   "train": "与第 1 周相同动作与重量，尝试在保持技术的前提下多做 1 次。",
+   "technique": "检查呼吸节奏（发力呼气、还原吸气）与核心收紧；不要憋气。",
+   "recovery": "观察睡眠、食欲与肌肉酸痛（DOMS）；轻度酸痛可散步或拉伸。",
+   "advance": "同重量下测试次数有小幅增加，且没有明显疲劳累积。"
+  },
+  {
+   "week": 3,
+   "phase": "技术期",
+   "theme": "动作幅度与离心控制",
+   "learn": "理解全幅度动作、离心收缩与向心收缩；RIR 2–3 的含义。",
+   "train": "保持动作次数，开始记录每组 RIR；复合动作组间休息 90–120 秒。",
+   "technique": "离心下放控制 2–3 秒，底部不弹震；逐步把 RIR 从 3–4 降到 2–3。",
+   "recovery": "睡眠不足时当天主动减 1 组；训练后补充含蛋白质的正餐。",
+   "advance": "动作幅度一致、无明显借力；可在目标次数区间内稳定完成。"
+  },
+  {
+   "week": 4,
+   "phase": "技术期",
+   "theme": "第一次复盘",
+   "learn": "学会用“趋势”而非单次表现评估进步；区分酸痛与疼痛。",
+   "train": "照常训练；回看 3 周日志，挑出 2 个进步最明显的动作和 1 个最不稳的动作。",
+   "technique": "对最不稳的动作减重 10–20% 重修技术，必要时拍视频或请教练看。",
+   "recovery": "如连续 3 天以上疲劳、睡差或关节不适，本周可做减量周（每组减 1 组或重量）。",
+   "advance": "4 周出勤 ≥ 80%，所有动作无尖锐疼痛，至少一半动作重量或次数有进步。"
+  },
+  {
+   "week": 5,
+   "phase": "容量期",
+   "theme": "增加一组训练量",
+   "learn": "理解训练容量与边际收益；知道新手每肌群每周约 6–12 组。",
+   "train": "主要复合动作各加 1 组（上限 4 组）；孤立动作维持 2 组。",
+   "technique": "容量增加后优先保证动作质量，疲劳时不要用变形动作硬撑。",
+   "recovery": "容量期更容易疲劳，保证睡眠与蛋白质（约 1.6 g/kg/天）。",
+   "advance": "新组数下仍能保持 RIR 2–3 与动作标准，没有持续关节痛。"
+  },
+  {
+   "week": 6,
+   "phase": "容量期",
+   "theme": "双重渐进",
+   "learn": "掌握双重渐进：先加次数到区间上限，再加小重量回到下限。",
+   "train": "若某动作 3 组都能做到次数上限（如 12 次），下次加最小重量（上肢约 1–2.5 kg，下肢约 2.5–5 kg）。",
+   "technique": "加重量后允许次数暂时下降，但不应牺牲动作幅度。",
+   "recovery": "每周至少 2–3 天完全休息或低强度步行；不要连续两天练同一肌群高强度。",
+   "advance": "至少 2–3 个主要动作成功完成一次加重量。"
+  },
+  {
+   "week": 7,
+   "phase": "容量期",
+   "theme": "补强弱项",
+   "learn": "认识自己的弱项（技术、力量或恢复）；理解“最小有效剂量”。",
+   "train": "保持主计划；对技术最弱的 1 个动作额外做 1–2 组轻重量练习。",
+   "technique": "弱项动作放慢速度、录像对照；不要同时改多个技术点。",
+   "recovery": "每天步行 6000–8000 步作为低强度活动；睡眠优先于额外加练。",
+   "advance": "弱项动作达到与其它动作相近的稳定度。"
+  },
+  {
+   "week": 8,
+   "phase": "容量期",
+   "theme": "第二次复盘与减量",
+   "learn": "理解减量周（deload）为什么能让后续进步更好。",
+   "train": "若疲劳累积明显，本周容量减半或重量降到约 60–70%；状态好则继续并提前安排第 9 周减量。",
+   "technique": "减量周专注动作质量，不追新重量。",
+   "recovery": "连续 7 天尽量规律睡眠；检查体重、腰围、静息状态。",
+   "advance": "疲劳感下降、训练意愿恢复；多数动作重量高于第 4 周。"
+  },
+  {
+   "week": 9,
+   "phase": "强化期",
+   "theme": "提高训练强度",
+   "learn": "理解强度（%1RM、RIR）与容量的关系；知道为什么不必每组力竭。",
+   "train": "主要复合动作调整为 6–10 次、RIR 1–2；孤立动作保持 10–15 次。",
+   "technique": "强度提高时更需要热身组与稳定呼吸；大重量动作务必使用保护或器械替代。",
+   "recovery": "强化期减少多余有氧与额外加练；睡眠不足时把 RIR 调回 2–3。",
+   "advance": "复合动作能在 RIR 1–2 下完成目标次数且动作不变形。"
+  },
+  {
+   "week": 10,
+   "phase": "强化期",
+   "theme": "自调节训练",
+   "learn": "使用 RPE/RIR 根据当天状态微调重量，而不是死守计划。",
+   "train": "热身组后自评：状态差则降 5–10% 重量，状态好则多 1 次；记录每次 RIR。",
+   "technique": "所有大重量组均在安全架/保护下完成；不测试未受训的 1RM。",
+   "recovery": "每两周可安排一次 20–30 分钟低强度有氧（坡度快走/椭圆机）。",
+   "advance": "能根据 RPE 自主调整并保持完成率 ≥ 90%。"
+  },
+  {
+   "week": 11,
+   "phase": "强化期",
+   "theme": "巩固与挑战",
+   "learn": "理解力量与肌肉增长的长期性；制定下一阶段的初步目标。",
+   "train": "按计划训练；在最后一周挑选 1–2 个安全动作做“次数挑战”（不改变技术）。",
+   "technique": "对比第 3 周视频/记录，确认动作幅度与稳定性改善。",
+   "recovery": "为第 12 周减量做准备，避免在最后两周过度加练。",
+   "advance": "12 周出勤 ≥ 80%；多数动作重量或次数较第 1 周提升。"
+  },
+  {
+   "week": 12,
+   "phase": "减量复盘",
+   "theme": "总结与下一周期",
+   "learn": "学会独立制定下一周期计划：目标、频率、动作、容量与进阶条件。",
+   "train": "减量周：每组减 1 组、重量约 60–70%，保持动作模式；记录复盘数据。",
+   "technique": "复盘每个动作的起始/最低点视频，写下 1 个下一周期要改的技术点。",
+   "recovery": "补充睡眠与蛋白质；如体重/腰围变化过快，回看饮食与能量平衡。",
+   "advance": "完成 12 周总结：出勤率、主要动作进步、身体围度/体重趋势、下一周期计划。"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personal Fitness OS · 个人健身学习与成长系统</title>
+<meta name="description" content="Personal Fitness OS：面向零基础健身者的离线个人健身学习与执行系统，含今日训练、肌肉图谱、动作百科、器械识别、12 周计划、饮食预算、运动科学课程、记忆卡与身体档案。">
+<meta name="color-scheme" content="dark light">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar" aria-label="主导航">
+    <a class="brand" href="#/dashboard" aria-label="Personal Fitness OS 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M6 22c3-9 8-13 14-13 3 0 5 2 5 5 0 6-6 11-15 11H6v-3z"/><path d="M4 26h24"/></svg>
+      </span>
+      <span class="brand-text"><b>Personal Fitness OS</b><small>个人健身学习与成长系统</small></span>
+    </a>
+    <nav class="side-nav" id="sideNav"></nav>
+    <div class="side-foot">
+      <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色模式">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+        <span id="themeLabel">浅色模式</span>
+      </button>
+      <p class="side-note">数据仅保存在本机浏览器，不上传服务器。</p>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <a class="mobile-brand" href="#/dashboard" aria-label="首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 22c3-9 8-13 14-13 3 0 5 2 5 5 0 6-6 11-15 11H6v-3z"/><path d="M4 26h24"/></svg></span>
+        <b>Fitness OS</b>
+      </a>
+      <div class="search-wrap" role="search">
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        <input id="globalSearch" type="search" placeholder="搜索肌肉、动作、器械、课程、食物…" aria-label="全局搜索" autocomplete="off">
+        <span class="search-key" aria-hidden="true">/</span>
+        <div class="search-results" id="searchResults" role="listbox" hidden></div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-ghost btn-sm" id="openSettings" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1.1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.6 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 8.96 4.6H9a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.55 1z"/></svg>
+          <span>我的数据</span>
+        </button>
+        <button class="icon-btn mobile-theme" id="themeToggleMobile" type="button" aria-label="切换深浅色模式">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端主导航"></nav>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/core.js"></script>
+<script src="js/svg.js"></script>
+<script src="js/views.js"></script>
+<script src="js/workout.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

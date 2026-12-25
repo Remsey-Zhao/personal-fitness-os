@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 520" role="img" aria-label="muscles-front" class="muscle-map-svg">
+<style>
+  .body-base ellipse, .body-base path { fill: var(--body-base, #1b242c); stroke: var(--body-line, #2c3a45); stroke-width: 1; }
+  .muscle { cursor: pointer; outline: none; }
+  .muscle-shape { fill: var(--muscle-fill, #2f6b58); stroke: var(--muscle-stroke, #0b1512); stroke-width: 1.1; transition: fill .15s ease; }
+  .muscle:hover .muscle-shape, .muscle:focus-visible .muscle-shape { fill: var(--muscle-hover, #4fae8f); }
+  .muscle.active .muscle-shape { fill: var(--muscle-active, #8b6cf6); stroke: var(--muscle-active-stroke, #d9ceff); stroke-width: 1.6; }
+  .muscle-line { fill: none; stroke: var(--muscle-stroke, #0b1512); stroke-width: 1.2; pointer-events: none; }
+</style>
+
+  <g class="body-base">
+    <ellipse cx="120" cy="42" rx="23" ry="29"/>
+    <path d="M109 64 L131 64 L134 86 L106 86 Z"/>
+    <path d="M84 86 Q120 73 156 86 L151 166 L145 206 L95 206 L89 166 Z"/>
+    <path d="M62 96 L82 104 L59 210 L40 204 Z"/>
+    <path d="M40 204 L59 210 L42 314 L25 308 Z"/>
+    <ellipse cx="32" cy="326" rx="10" ry="15" transform="rotate(8 32 326)"/>
+    <path d="M178 96 L158 104 L181 210 L200 204 Z"/>
+    <path d="M200 204 L181 210 L198 314 L215 308 Z"/>
+    <ellipse cx="208" cy="326" rx="10" ry="15" transform="rotate(-8 208 326)"/>
+    <path d="M94 206 L120 206 L116 350 L90 350 Z"/>
+    <path d="M90 350 L116 350 L109 458 L92 458 Z"/>
+    <path d="M92 458 L109 458 L111 474 L84 474 Z"/>
+    <path d="M146 206 L120 206 L124 350 L150 350 Z"/>
+    <path d="M150 350 L124 350 L131 458 L148 458 Z"/>
+    <path d="M148 458 L131 458 L129 474 L156 474 Z"/>
+  </g>
+  <g class="muscle" data-muscle="deltoid_lateral" tabindex="0" role="button" aria-label="三角肌中束"><title>三角肌中束</title><ellipse class="muscle-shape" cx="59" cy="126" rx="10" ry="25" transform="rotate(-12 59 126)"/><ellipse class="muscle-shape" cx="181" cy="126" rx="10" ry="25" transform="rotate(12 181 126)"/></g>
+  <g class="muscle" data-muscle="deltoid_anterior" tabindex="0" role="button" aria-label="三角肌前束"><title>三角肌前束</title><ellipse class="muscle-shape" cx="74" cy="112" rx="13" ry="21" transform="rotate(-18 74 112)"/><ellipse class="muscle-shape" cx="166" cy="112" rx="13" ry="21" transform="rotate(18 166 112)"/></g>
+  <g class="muscle" data-muscle="pectoralis_major" tabindex="0" role="button" aria-label="胸大肌"><title>胸大肌</title><path class="muscle-shape" d="M90 114 Q106 106 118 114 Q120 134 108 147 Q92 145 86 130 Z"/><path class="muscle-shape" d="M150 114 Q134 106 122 114 Q120 134 132 147 Q148 145 154 130 Z"/></g>
+  <g class="muscle" data-muscle="biceps" tabindex="0" role="button" aria-label="肱二头肌"><title>肱二头肌</title><ellipse class="muscle-shape" cx="57" cy="170" rx="12" ry="30" transform="rotate(8 57 170)"/><ellipse class="muscle-shape" cx="183" cy="170" rx="12" ry="30" transform="rotate(-8 183 170)"/></g>
+  <g class="muscle" data-muscle="forearms" tabindex="0" role="button" aria-label="前臂肌群"><title>前臂肌群</title><ellipse class="muscle-shape" cx="40" cy="262" rx="11" ry="45" transform="rotate(8 40 262)"/><ellipse class="muscle-shape" cx="200" cy="262" rx="11" ry="45" transform="rotate(-8 200 262)"/></g>
+  <g class="muscle" data-muscle="rectus_abdominis" tabindex="0" role="button" aria-label="腹直肌"><title>腹直肌</title><rect class="muscle-shape" x="106" y="154" width="28" height="54" rx="7"/><path class="muscle-line" d="M106 172 H134 M106 190 H134 M120 154 V208"/></g>
+  <g class="muscle" data-muscle="obliques" tabindex="0" role="button" aria-label="腹斜肌"><title>腹斜肌</title><path class="muscle-shape" d="M92 158 Q104 160 104 198 L96 203 Q87 184 89 162 Z"/><path class="muscle-shape" d="M148 158 Q136 160 136 198 L144 203 Q153 184 151 162 Z"/></g>
+  <g class="muscle" data-muscle="quadriceps" tabindex="0" role="button" aria-label="股四头肌"><title>股四头肌</title><path class="muscle-shape" d="M96 216 L118 216 Q117 272 112 330 Q102 340 94 328 Q89 272 96 216 Z"/><path class="muscle-shape" d="M144 216 L122 216 Q123 272 128 330 Q138 340 146 328 Q151 272 144 216 Z"/></g>
+</svg>

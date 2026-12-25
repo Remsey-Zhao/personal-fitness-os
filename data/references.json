@@ -1,0 +1,86 @@
+{
+ "_note": "链接可用性检查时间 2026-12-25（脚本访问）；部分站点对自动请求返回 403/503，需用浏览器人工访问。",
+ "references": {
+  "openstax_ap": {
+   "title": "OpenStax Anatomy and Physiology 2e (免费开放教材)",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+   "note": "人体肌肉、骨骼、神经系统基础；CC BY 4.0 开放授权。"
+  },
+  "who_obesity": {
+   "title": "WHO: Obesity and overweight (fact sheet)",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight",
+   "note": "BMI 分类与超重/肥胖的健康风险。"
+  },
+  "issn_protein": {
+   "title": "Jäger et al. 2017. ISSN Position Stand: Protein and exercise",
+   "url": "https://doi.org/10.1186/s12970-017-0177-8",
+   "note": "运动人群蛋白质摄入 1.4–2.0 g/kg/day 共识。"
+  },
+  "schoenfeld_load": {
+   "title": "Schoenfeld et al. 2017. Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28834797/",
+   "note": "低负荷 vs 高负荷在相近努力程度下均可增肌增力（J Strength Cond Res, 2017）。"
+  },
+  "schoenfeld_freq": {
+   "title": "Schoenfeld et al. 2016. Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/",
+   "note": "每周训练频率与肌肥大关系的系统综述。"
+  },
+  "mifflin": {
+   "title": "Mifflin et al. 1990. A new predictive equation for resting energy expenditure",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2305711/",
+   "note": "Mifflin-St Jeor 基础代谢公式原始文献。"
+  },
+  "morton_protein": {
+   "title": "Morton et al. 2018. Protein supplementation and resistance training-induced gains",
+   "url": "https://doi.org/10.1136/bjsports-2017-097608",
+   "note": "蛋白质补充对阻力训练增肌增益的 meta 分析（约 1.6 g/kg/day 后趋平）。"
+  },
+  "sleep_aasm": {
+   "title": "Watson et al. 2015. Recommended Amount of Sleep for a Healthy Adult: AASM/SRS Joint Consensus Statement",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26039963/",
+   "note": "AASM/SRS 成人每晚 7 小时以上睡眠共识（Sleep, 2015）。"
+  },
+  "acsm_progression": {
+   "title": "ACSM 2009. Progression Models in Resistance Training for Healthy Adults",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/",
+   "note": "阻力训练渐进原则与新手/进阶处方。"
+  },
+  "acsm_quantity": {
+   "title": "ACSM 2011. Quantity and Quality of Exercise for Developing and Maintaining Cardiorespiratory, Musculoskeletal, and Neuromotor Fitness",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21694556/",
+   "note": "ACSM 2011 运动处方立场声明：有氧、抗阻与神经运动训练的量与质（Med Sci Sports Exerc）。"
+  },
+  "cns_dietary": {
+   "title": "中国营养学会《中国居民膳食指南（2022）》",
+   "url": "http://dg.cnsoc.org/",
+   "note": "中国人群膳食结构、蔬果奶豆与盐油建议。"
+  },
+  "aragon_timing": {
+   "title": "Aragon & Schoenfeld 2013. Nutrient timing revisited",
+   "url": "https://doi.org/10.1186/1550-2783-10-5",
+   "note": "训练前后蛋白质时间窗：总摄入比精确时间更重要。"
+  },
+  "schoenfeld_meal": {
+   "title": "Schoenfeld & Aragon 2018. How much protein can the body use in a single meal for MPS?",
+   "url": "https://doi.org/10.1186/s12970-018-0215-1",
+   "note": "单餐蛋白质与肌肉蛋白质合成的剂量讨论。"
+  },
+  "frankenfield": {
+   "title": "Frankenfield et al. 2005. Comparison of predictive equations for resting metabolic rate",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15883556/",
+   "note": "BMR 预测公式的准确性比较，提示个体误差。"
+  },
+  "nsca": {
+   "title": "NSCA 官方网站（继续教育与专业资源入口）",
+   "url": "https://www.nsca.com/",
+   "note": "肌力与体能训练专业组织；部分资料对脚本访问返回 403，人工浏览器可访问。"
+  },
+  "acsm": {
+   "title": "ACSM 官方网站",
+   "url": "https://www.acsm.org/",
+   "note": "美国运动医学会；来自中国大陆的网络可能需要稳定国际网络访问。"
+  }
+ },
+ "_verified": "2026-12-25：通过 PubMed E-utilities 与 Crossref API 核对题名与 DOI/PMID；网页直连状态见 tests/link-check.json。"
+}
